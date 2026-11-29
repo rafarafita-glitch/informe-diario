@@ -2,12 +2,27 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Informe de actualidad</title><link>https://rafarafita-glitch.github.io/informe-diario/</link><language>es-es</language>
 <atom:link href="https://rafarafita-glitch.github.io/informe-diario/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Programa diario de actualidad: España, Europa, Estados Unidos y China, energía (gas, TTF, petróleo y electricidad) y mercados, contado en clave radiofónica.</description><lastBuildDate>Sat, 28 Nov 2026 04:52:33 +0000</lastBuildDate>
+<description>Programa diario de actualidad: España, Europa, Estados Unidos y China, energía (gas, TTF, petróleo y electricidad) y mercados, contado en clave radiofónica.</description><lastBuildDate>Sun, 29 Nov 2026 04:53:00 +0000</lastBuildDate>
 <itunes:author>Informe de actualidad</itunes:author><itunes:owner><itunes:name>Informe de actualidad</itunes:name><itunes:email>rafarafita@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://rafarafita-glitch.github.io/informe-diario/cover.jpg"/><image><url>https://rafarafita-glitch.github.io/informe-diario/cover.jpg</url><title>Informe de actualidad</title><link>https://rafarafita-glitch.github.io/informe-diario/</link></image>
 <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>Informe de actualidad – sábado 28 de noviembre de 2026</title>
+<item><title>Informe de actualidad – domingo 29 de noviembre de 2026</title>
+<description>Resumen ejecutivo:
+1. España vota hoy en elecciones generales: colegios de 9:00 a 20:00 y primeros resultados desde las 21:00.
+2. Las encuestas publicadas, salvo el CIS, daban a PP y Vox entre 187 y 210 escaños, por encima de la mayoría absoluta (176).
+3. El Ibex 35 cerró el viernes en 19.386 puntos (+1,7 %; +2,7 % semanal), aupado por la banca y un IPC de noviembre del 4,1 %.
+4. El TTF cerró el viernes en torno a 84,5 €/MWh (unos -3 €/MWh en el día), tras tocar 96 €/MWh el lunes.
+5. Los almacenes de gas de la UE rondan el 67 %, de los niveles más bajos desde 2011, con frío previsto hasta mediados de diciembre.
+6. El Brent cerró en 95,4 dólares (+3 % semanal); la OPEP+ se reúne hoy y se espera que mantenga la producción en el primer trimestre de 2027.
+7. El bloqueo de EE. UU. a Irán y las minas en Ormuz amenazan crudo y GNL del Golfo; Catar prolonga la fuerza mayor hasta fin de año.
+8. Wall Street rebotó con la inteligencia artificial: Dow Jones +1,2 % (50.775) y S&amp;P 500 +1,6 %.
+9. S&amp;P rebaja a negativa la perspectiva de Francia y la cumbre de Bruselas deja en el aire el presupuesto de la UE.
+10. Entra en vigor el RD 1063/2026 de autoconsumo: permanencia mínima de un mes y nueva modalidad de excedentes compartidos.</description><link>https://rafarafita-glitch.github.io/informe-diario/informes/2026-11-29.html</link>
+<guid isPermaLink="false">informe-2026-11-29</guid><pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+<enclosure url="https://rafarafita-glitch.github.io/informe-diario/audio/Informe_2026-11-29.mp3" length="7124716" type="audio/mpeg"/>
+<itunes:duration>890</itunes:duration><itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType></item><item><title>Informe de actualidad – sábado 28 de noviembre de 2026</title>
 <description>Resumen ejecutivo:
 1. España vota mañana en elecciones generales anticipadas; hoy, jornada de reflexión, con unos 38,7 millones de electores y 350 escaños en juego.
 2. La campaña cerró con Sánchez en Madrid, Feijóo en Sevilla, Abascal en Valencia y Colau y Montero en Madrid, tras un debate a cuatro muy tenso.
