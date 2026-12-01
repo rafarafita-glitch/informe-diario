@@ -2,12 +2,27 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Informe de actualidad</title><link>https://rafarafita-glitch.github.io/informe-diario/</link><language>es-es</language>
 <atom:link href="https://rafarafita-glitch.github.io/informe-diario/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Programa diario de actualidad: España, Europa, Estados Unidos y China, energía (gas, TTF, petróleo y electricidad) y mercados, contado en clave radiofónica.</description><lastBuildDate>Mon, 30 Nov 2026 05:02:04 +0000</lastBuildDate>
+<description>Programa diario de actualidad: España, Europa, Estados Unidos y China, energía (gas, TTF, petróleo y electricidad) y mercados, contado en clave radiofónica.</description><lastBuildDate>Tue, 01 Dec 2026 05:05:43 +0000</lastBuildDate>
 <itunes:author>Informe de actualidad</itunes:author><itunes:owner><itunes:name>Informe de actualidad</itunes:name><itunes:email>rafarafita@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://rafarafita-glitch.github.io/informe-diario/cover.jpg"/><image><url>https://rafarafita-glitch.github.io/informe-diario/cover.jpg</url><title>Informe de actualidad</title><link>https://rafarafita-glitch.github.io/informe-diario/</link></image>
 <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>Informe de actualidad – lunes 30 de noviembre de 2026</title>
+<item><title>Informe de actualidad – martes 1 de diciembre de 2026</title>
+<description>Resumen ejecutivo:
+1. PP y Vox suman 186 escaños, diez por encima de la mayoría absoluta, con participación récord; Feijóo reúne hoy a la dirección del PP.
+2. Sánchez dimite como secretario general del PSOE y deja el escaño; una gestora dirigirá el partido hasta un congreso con primarias.
+3. El Ibex cierra plano (19.394 puntos) pese al resultado electoral y gana cerca de un 4% en noviembre.
+4. Bruselas congela parte del último pago Next Generation (solicitud de 25.861 M€) por siete hitos incumplidos; España pierde otros 627 M€.
+5. El euríbor cierra noviembre en el 3,314%, máximo desde julio de 2024; el BCE apunta a subir tipos el 17 de diciembre.
+6. El TTF rebota a unos 85 €/MWh por el frío y el Golfo, pero cae con fuerza en noviembre; almacenamientos UE en torno al 66%, mínimo de 13 años.
+7. El pool español marca 227 €/MWh de media para hoy; la victoria del PP reabre la prórroga nuclear (Endesa e Iberdrola).
+8. Wall Street cierra noviembre con rebote tecnológico (Nasdaq +1,45%); Jensen Huang (Nvidia) comparece ante el Congreso.
+9. EE. UU. alerta a sus empresas del deterioro del clima inversor en China, a dos semanas de la cumbre Trump-Xi en Miami.
+10. Francia confirma en apelación la condena a Sarkozy por la financiación libia; Estonia cierra sus pasos fronterizos con Rusia.</description><link>https://rafarafita-glitch.github.io/informe-diario/informes/2026-12-01.html</link>
+<guid isPermaLink="false">informe-2026-12-01</guid><pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+<enclosure url="https://rafarafita-glitch.github.io/informe-diario/audio/Informe_2026-12-01.mp3" length="6220587" type="audio/mpeg"/>
+<itunes:duration>777</itunes:duration><itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType></item><item><title>Informe de actualidad – lunes 30 de noviembre de 2026</title>
 <description>Resumen ejecutivo:
 1. El PP gana las elecciones generales con unos 134 escaños y, junto a Vox, que sube a unos 52, supera holgadamente la mayoría absoluta de 176.
 2. El PSOE se queda en 116 diputados; Sánchez reconoce la derrota y felicita a Feijóo, pero no aclara su futuro como líder socialista.
