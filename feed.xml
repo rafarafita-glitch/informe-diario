@@ -2,12 +2,27 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Informe de actualidad</title><link>https://rafarafita-glitch.github.io/informe-diario/</link><language>es-es</language>
 <atom:link href="https://rafarafita-glitch.github.io/informe-diario/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Programa diario de actualidad: España, Europa, Estados Unidos y China, energía (gas, TTF, petróleo y electricidad) y mercados, contado en clave radiofónica.</description><lastBuildDate>Wed, 02 Dec 2026 04:52:40 +0000</lastBuildDate>
+<description>Programa diario de actualidad: España, Europa, Estados Unidos y China, energía (gas, TTF, petróleo y electricidad) y mercados, contado en clave radiofónica.</description><lastBuildDate>Thu, 03 Dec 2026 04:51:47 +0000</lastBuildDate>
 <itunes:author>Informe de actualidad</itunes:author><itunes:owner><itunes:name>Informe de actualidad</itunes:name><itunes:email>rafarafita@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://rafarafita-glitch.github.io/informe-diario/cover.jpg"/><image><url>https://rafarafita-glitch.github.io/informe-diario/cover.jpg</url><title>Informe de actualidad</title><link>https://rafarafita-glitch.github.io/informe-diario/</link></image>
 <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
-<item><title>Informe de actualidad – miércoles 2 de diciembre de 2026</title>
+<item><title>Informe de actualidad – jueves 3 de diciembre de 2026</title>
+<description>Resumen ejecutivo:
+1. Feijóo pedirá a Vox un compromiso por escrito para aprobar cuatro Presupuestos; PP y Vox suman 186 escaños y la negociación arrancará después del puente.
+2. La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez, aunque no aporta pruebas directas de reuniones del presidente con la trama.
+3. El paro bajó en noviembre en 4.234 personas, pero la afiliación cayó en 11.035 por el fin de temporada en la hostelería.
+4. Inditex gana 4.982 millones en nueve meses, un 8% más, y arranca la campaña de invierno vendiendo un 8% más.
+5. El gas TTF ronda los 87 euros por megavatio hora, casi el triple que hace un año, con los almacenamientos europeos en torno al 64%.
+6. Un metanero fue alcanzado por un proyectil al salir de Ormuz; Qatar mantiene la fuerza mayor sobre parte de su GNL hasta finales de diciembre.
+7. El precio mayorista de la luz en España sube hoy a unos 235 euros por megavatio hora, un 5% más que ayer.
+8. La OTAN, reunida en Bruselas, admite que la guerra de Ucrania puede extenderse; Rusia mató ayer a al menos 17 personas y dañó la embajada alemana en Kiev.
+9. Wall Street cierra mixto: el Dow encadena siete subidas, Nvidia cae por el escándalo de espionaje chino y el mercado da por hecha una subida de tipos de la Fed la semana próxima.
+10. Muere Warren Buffett a los 96 años, el inversor más influyente de su generación.</description><link>https://rafarafita-glitch.github.io/informe-diario/informes/2026-12-03.html</link>
+<guid isPermaLink="false">informe-2026-12-03</guid><pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+<enclosure url="https://rafarafita-glitch.github.io/informe-diario/audio/Informe_2026-12-03.mp3" length="6524331" type="audio/mpeg"/>
+<itunes:duration>815</itunes:duration><itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType></item><item><title>Informe de actualidad – miércoles 2 de diciembre de 2026</title>
 <description>Resumen ejecutivo:
 1. El PP de Feijóo, ganador de las generales del 29-N, se encamina a un Gobierno de coalición con Vox: entre ambos suman 186 escaños y Génova quiere tener Gobierno entre Año Nuevo y Reyes.
 2. Pedro Sánchez deja la secretaría general del PSOE y no recogerá su acta; el partido busca una gestora y aplaza la batalla sucesoria.
